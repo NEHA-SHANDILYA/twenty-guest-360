@@ -1,0 +1,21 @@
+bill_no,outlet_code,outlet_name,city,bill_datetime,guest_name,guest_phone,guest_email,marketing_consent,channel,covers,items,subtotal_inr,gst_inr,total_inr,payment_mode
+A1001,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-09-06T13:12:00+05:30,Aditi Rao,+91 90000 10001,aditi.rao@example.com,Y,DINE_IN,4,Paneer Tikka;Dal Makhani;Garlic Naan x4;Masala Chaas x4,1640.00,82.00,1722.00,UPI
+A1017,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-10-04T20:41:00+05:30,Aditi Rao,09000010001,aditi.rao@example.com,Y,DINE_IN,2,Hara Bhara Kabab;Veg Biryani;Gulab Jamun,890.00,44.50,934.50,CARD
+A1033,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-11-08T13:30:00+05:30,Aditi Rao,+919000010001,aditi.rao@example.com,Y,DINE_IN,5,Paneer Tikka;Malai Kofta;Jeera Rice;Butter Naan x5;Rasmalai x2,2210.00,110.50,2320.50,UPI
+A1049,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-12-02T21:05:00+05:30,Aditi Rao,90000 10001,aditi.rao@example.com,Y,DELIVERY,2,Dal Makhani;Butter Naan x2;Veg Pulao,760.00,38.00,798.00,UPI
+A1049,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-12-02T21:05:00+05:30,Aditi Rao,90000 10001,aditi.rao@example.com,Y,DELIVERY,2,Dal Makhani;Butter Naan x2;Veg Pulao,760.00,38.00,798.00,UPI
+P2003,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-07-12T19:50:00+05:30,Rahul Verma,+91 90000 10002,rahul.verma@example.com,Y,DINE_IN,3,Chicken 65;Butter Chicken;Laccha Paratha x3,1380.00,69.00,1449.00,CARD
+P2011,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-08-02T20:15:00+05:30,Rahul Verma,+91 90000 10002,rahul.verma@example.com,Y,DINE_IN,4,Mutton Seekh Kebab;Butter Chicken;Jeera Rice;Butter Naan x4,1960.00,98.00,2058.00,CARD
+P2024,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-09-20T14:05:00+05:30,Rahul Verma,+91 90000 10002,rahul.verma@example.com,Y,TAKEAWAY,1,Chicken Biryani;Raita,420.00,21.00,441.00,UPI
+M3005,MUM-BAN-01,Masala Junction Bandra,Mumbai,2026-11-15T12:45:00+05:30,Priya Nair,+91 90000 10003,priya.nair@example.com,N,DINE_IN,2,Masala Dosa;Filter Coffee x2,360.00,18.00,378.00,UPI
+M3019,MUM-BAN-01,Masala Junction Bandra,Mumbai,2026-12-06T13:10:00+05:30,Priya Nair,+91 90000 10003,priya.nair@example.com,N,DINE_IN,2,Pav Bhaji;Masala Dosa;Filter Coffee x2,520.00,26.00,546.00,WALLET
+D4002,DEL-HKV-01,Masala Junction Hauz Khas,New Delhi,2026-10-18T21:30:00+05:30,Karan Mehta,+91 90000 10004,karan.mehta@example.com,Y,DINE_IN,6,Amritsari Fish;Chicken Tikka;Dal Makhani;Butter Chicken;Butter Naan x6;Kulfi x3,3480.00,174.00,3654.00,CARD
+D4027,DEL-HKV-01,Masala Junction Hauz Khas,New Delhi,2026-12-11T22:05:00+05:30,Karan Mehta,+91 90000 10004,karan.mehta@example.com,Y,DINE_IN,4,Chicken Tikka;Rogan Josh;Butter Naan x4;Phirni x2,2240.00,112.00,2352.00,CARD
+P2030,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-11-01T09:40:00+05:30,Sneha Kulkarni,+91 90000 10005,sneha.k@example.com,Y,DINE_IN,2,Misal Pav x2;Cutting Chai x2,280.00,14.00,294.00,CASH
+P2041,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-12-13T09:25:00+05:30,Sneha Kulkarni,+91 90000 10005,sneha.k@example.com,Y,DINE_IN,3,Poha;Misal Pav x2;Cutting Chai x3,410.00,20.50,430.50,UPI
+M3022,MUM-BAN-01,Masala Junction Bandra,Mumbai,2026-12-08T23:15:00+05:30,Imran Shaikh,+91 90000 10006,,N,DELIVERY,1,Chicken Biryani;Mirchi Ka Salan,450.00,22.50,472.50,UPI
+B1052,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-12-09T19:20:00+05:30,Meera Iyer,+91 90000 10007,meera.iyer@example.com,Y,DINE_IN,2,Veg Thali x2;Sweet Lassi x2,780.00,39.00,819.00,CARD
+D4031,DEL-HKV-01,Masala Junction Hauz Khas,New Delhi,2026-12-12T13:55:00+05:30,Vikram Singh,+91 90000 10008,vikram.singh@example.com,N,TAKEAWAY,1,Chole Bhature;Sweet Lassi,310.00,15.50,325.50,CASH
+M3027,MUM-BAN-01,Masala Junction Bandra,Mumbai,2026-12-10T20:30:00+05:30,Fatima Khan,+91 90000 10009,fatima.khan@example.com,Y,DINE_IN,3,Chicken Tikka;Mutton Biryani;Raita;Phirni x3,1650.00,82.50,1732.50,UPI
+B1058,BLR-IND-01,Masala Junction Indiranagar,Bengaluru,2026-12-14T21:45:00+05:30,Rohan Das,+91 90000 10010,,N,DELIVERY,1,Chicken Kathi Roll x2;Masala Fries,380.00,19.00,399.00,WALLET
+P1987,PUN-KP-01,Masala Junction Koregaon Park,Pune,2026-06-21T20:35:00+05:30,Rahul Verma,+91-90000-10002,rahul.verma@example.com,Y,DINE_IN,2,Chicken Tikka;Butter Chicken;Garlic Naan x2,1240.00,62.00,1302.00,CARD

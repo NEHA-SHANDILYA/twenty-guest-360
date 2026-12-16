@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+.pnp.*
+
+# Twenty CLI build output (owned by the CLI; do not commit)
+.twenty/
+dist/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Test, eval and import output
+coverage/
+evals/results/
+importers/**/out/
+*.log
+
+# Real customer exports must never be committed; only the fake sample is allowed
+data/*.csv
+!data/sample-pos-export.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
